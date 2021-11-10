@@ -112,7 +112,6 @@ https://docs.microsoft.com/en-us/microsoft-365/compliance/encryption-office-365-
 https://github.com/MicrosoftDocs/microsoft-365-docs/blob/public/microsoft-365/compliance/encryption-office-365-certificate-chains-itar.md
 
 
-
 Outbound Internet access 
 https://docs.microsoft.com/azure/active-directory/connect/active-directory-aadconnect-pass-through-authentication-quick-start?azureportal=true
 
@@ -233,7 +232,6 @@ ExpressRoute
 https://azure.microsoft.com/services/expressroute/?azure-portal=true
 
 https://docs.microsoft.com/previous-versions/tn-archive/dd163570%28v=technet.10%29?azure-portal=true
-
 
 https://support.office.com/article/share-files-and-folders-in-onedrive-for-business-72f26d6c-bf9e-432c-8b96-e3c2437f5b65?azureportal=true
 
