@@ -1,11 +1,49 @@
 Welcome to the MS-100 wiki!
 
+Exame MS-100: Microsoft 365 Identity and Services
+https://docs.microsoft.com/pt-br/learn/certifications/exams/ms-100
+
+Roteiro de aprendizagem
+1) Crie seu tenant
+https://docs.microsoft.com/pt-br/learn/paths/design-microsoft-365-tenant/
+
+2) Prepare seu tenant
+https://docs.microsoft.com/pt-br/learn/paths/configure-your-microsoft-365-tenant/
+
+3) Gerencie seu tenant
+https://docs.microsoft.com/pt-br/learn/paths/manage-your-microsoft-365-tenant/
+
+4) Explore os serviços
+https://docs.microsoft.com/pt-br/learn/paths/explore-microsoft-365-platform-services/
+
+5) Planejar e implementar a sincronização de identidade
+https://docs.microsoft.com/pt-br/learn/paths/plan-implement-identity-synchronization/
+
+6) Planejar a implementação do Azure AD Connect
+https://docs.microsoft.com/pt-br/learn/modules/plan-for-azure-ad-connect-implementation/
+
+7) Implementar o Azure AD Connect
+https://docs.microsoft.com/pt-br/learn/modules/implement-azure-ad-connect/
+
+8) Implementar aplicativos e acesso externo no Azure AD
+https://docs.microsoft.com/pt-br/learn/paths/implement-applications-external-access-azure-ad/
+
+9) Planejar ambientes híbridos
+https://docs.microsoft.com/pt-br/learn/modules/plan-your-hybrid-requirements-for-your-microsoft-365-deployment/
+
+10) Gerenciar Usuários, Grupo de Segurança e Licenças
+https://github.com/ecaha/ms100/blob/master/T03/ManagingUsers.md
+
+
+
 https://github.com/MicrosoftLearning/MS-100T00-Microsoft-365-Identity-and-Services
 https://github.com/MicrosoftLearning/MS-100T00-Microsoft-365-Identity-and-Services/blob/master/readme.md
 https://github.com/ecaha/ms100
 https://github.com/ONLC-Classes/MS-100
 https://docs.microsoft.com/en-us/azure/active-directory/hybrid/how-to-connect-install-select-installation
 https://github.com/MicrosoftLearning/MS-100T00-Microsoft-365-Identity-and-Services/tree/master/Instructions/Labs
+
+
 https://aka.ms/office-365/1298?azure-portal=true
 https://docs.microsoft.com/azure/active-directory/active-directory-identityprotection?azure-portal=true
 https://docs.microsoft.com/azure/active-directory/active-directory-privileged-identity-management-configure?azure-portal=true
@@ -148,6 +186,7 @@ Lista de compatibilidade de federação do AD do Azure
 https://docs.microsoft.com/pt-br/azure/active-directory/hybrid/how-to-connect-fed-compatibility?azure-portal=true
 
 DyrSinc and AD Connect
+https://docs.microsoft.com/en-us/azure/active-directory/hybrid/how-to-connect-install-prerequisites
 
 https://social.technet.microsoft.com/wiki/contents/articles/19901.dirsync-list-of-attributes-that-are-synced-by-the-azure-active-directory-sync-tool.aspx?azure-portal=true
 
@@ -202,7 +241,10 @@ https://support.office.com/article/manage-your-onedrive-for-business-storage-315
 
 https://support.office.com/article/invalid-file-characters-and-file-types-in-onedrive-for-business-64883a5d-228e-48f5-b3d2-eb39e07630fa?azure-portal=true
 
+Azure Active Directory
+https://azure.microsoft.com/pt-br/pricing/details/active-directory/
 
-
+Planejamento de rede e ajuste de desempenho para o Microsoft 365
+https://docs.microsoft.com/pt-br/microsoft-365/enterprise/network-planning-and-performance?redirectSourcePath=%252fen-us%252farticle%252fNetwork-planning-and-performance-tuning-for-Office-365-e5f1228c-da3c-4654-bf16-d163daee8848&view=o365-worldwide
 
 
